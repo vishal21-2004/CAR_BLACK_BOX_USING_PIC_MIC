@@ -1,0 +1,13 @@
+/build/
+/dist/*
+!/dist/default/
+/dist/default/*
+!/dist/default/production/
+/dist/default/production/*
+!/dist/default/production/CAR_BLACK_BOX.X.production.hex
+
+/nbproject/private/
+*.d
+*.o
+*.elf
+*.map
